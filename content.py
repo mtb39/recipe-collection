@@ -85,7 +85,11 @@ seven_fishes_recipes = [{'id': 'crab-mushrooms',
             'Gently fold in all the seafood. Finish with parsley and olive oil, and serve promptly.'],
   'note': 'Practical adjustment: a wine-filled pan will simmer rather than sear. For browning, pat the '
           'scallops dry and sear them separately in a hot pan, then combine with the sauce. This is a '
-          'suggested adjustment, not an instruction from the original email.'},
+          'suggested adjustment, not an instruction from the original email. For a grit-free sauce, strain the '
+          'clam and mussel steaming liquid through a fine-mesh sieve lined with a damp paper towel. Keep the '
+          'linguine cooking water separate. Toss the linguine with about ½ cup of strained broth to start; '
+          'add more as needed and taste before salting. If it is already briny enough, use some of the '
+          'reserved pasta water to loosen the sauce.'},
  {'id': 'flounder',
   'title': 'Breaded Flounder',
   'course': 'Main course',

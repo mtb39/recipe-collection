@@ -8,7 +8,13 @@ const original = JSON.parse(fs.readFileSync(new URL('fixtures/seven-fishes.json'
 const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
 assert.equal(data.menus.length, 3);
 const [seafood, thanksgiving, ziti] = data.menus;
-assert.deepEqual(seafood.recipes, original.recipes);
+const originalLinguine = original.recipes.find(r => r.id === 'seafood-pasta');
+const linguine = seafood.recipes.find(r => r.id === originalLinguine.id);
+assert.ok(linguine.note.startsWith(originalLinguine.note + ' '));
+assert.match(linguine.note, /strain.*damp paper towel.*½ cup.*taste before salting/i);
+assert.match(linguine.note, /reserved pasta water.*loosen/i);
+assert.ok(html.includes(linguine.note), 'the broth note is on the delivered recipe page');
+assert.deepEqual(seafood.recipes.map(r => r.id === linguine.id ? {...r, note: originalLinguine.note} : r), original.recipes);
 assert.deepEqual(seafood.shoppingGroups, original.shoppingGroups);
 assert.equal(seafood.storageKey, 'recipebook-sevenfishes-shopping-v1');
 assert.equal(new Set(seafood.recipes.flatMap(r => r.seafood)).size, 7);

@@ -12,6 +12,8 @@ The Seven Fishes recipe content was supplied by the owner on October 31, 2026, u
 No guest count, serving count, ingredient quantities beyond the reserved pasta water, dinner time or exact total preparation time was supplied. Do not scale or generate purchase quantities until the owner provides a base recipe or approves explicitly labeled estimates.
 
 ## Added notes, not source instructions
+
+- The linguine note on straining shellfish broth and starting with ½ cup in the sauce is an editorial suggestion, not a quantity from the original email.
 - Keep the calamari refrigerated during its soak.
 - Pat scallops dry and use a separate hot pan for a browned sear instead of trying to sear in wine broth.
 - The proposed prep order is organizational advice, not the source's schedule.
