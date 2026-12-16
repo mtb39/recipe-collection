@@ -57,35 +57,42 @@ seven_fishes_recipes = [{'id': 'crab-mushrooms',
   'seafood': ['Shrimp', 'Scallops', 'Clams', 'Mussels'],
   'time': 'Cook just before serving',
   'method': 'Stovetop',
-  'intro': 'Four kinds of seafood, white wine, cherry tomatoes and parsley in a glossy pan sauce.',
+  'intro': 'Clams, mussels, shrimp and scallops in a San Marzano tomato sauce with fresh basil and parsley.',
   'ingredients': ['Linguine',
                   'Salt',
                   'Olive oil',
                   'Butter',
-                  'Minced garlic',
+                  'Yellow onion, finely diced (about ¼ inch)',
+                  'Garlic, minced',
                   'Red pepper flakes',
+                  'Whole peeled San Marzano tomatoes, with their juices',
+                  'Fresh flat-leaf parsley, chopped',
+                  'Fresh basil, torn',
                   'Clams',
                   'Mussels',
-                  'White wine',
                   'Shrimp',
                   'Sea scallops',
-                  'Cherry tomatoes, halved',
-                  'Fresh parsley',
                   'Reserved pasta water — 1 cup'],
-  'steps': ['Cook linguine in salted water until just shy of al dente. Reserve 1 cup of pasta water before '
-            'draining.',
-            'Warm olive oil and butter in a deep pan. Sauté garlic and red pepper flakes until fragrant, '
-            'about 1 minute.',
-            'Add clams, mussels and white wine; cover for 3–5 minutes, until the shells open. Discard any '
-            'that stay closed. Set the cooked shellfish aside.',
-            'The original email says to sear shrimp and scallops in the same pan for 1–2 minutes per side, '
-            'then set them aside. See the practical adjustment below if you want a browned sear.',
-            'Toss cherry tomatoes and pasta in the pan juices. Add a little reserved pasta water until the '
-            'sauce coats the noodles.',
-            'Gently fold in all the seafood. Finish with parsley and olive oil, and serve promptly.'],
-  'note': 'Practical adjustment: a wine-filled pan will simmer rather than sear. For browning, pat the '
-          'scallops dry and sear them separately in a hot pan, then combine with the sauce. This is a '
-          'suggested adjustment, not an instruction from the original email.'},
+  'steps': ['Make the tomato base ahead if convenient. Crush the whole peeled tomatoes by hand and save their juices. '
+            'Soften the finely diced yellow onion in olive oil over medium heat, about 5–8 minutes. Add minced garlic '
+            'and a pinch of red pepper flakes and stir for about 30 seconds. Add the tomatoes and juices and simmer '
+            'uncovered for about 35–45 minutes, stirring occasionally, until the sauce coats a spoon.',
+            'Stir in chopped flat-leaf parsley near the end and torn basil off the heat. If making ahead, refrigerate '
+            'the sauce promptly in shallow containers, then reheat it before finishing the pasta.',
+            'Cook the linguine in a separate pot of salted water until just shy of al dente. Reserve 1 cup of pasta '
+            'water before draining.',
+            'Steam the clams and mussels in a separate covered pot with just enough water to cover the bottom in a '
+            'shallow layer. Start checking after 3–5 minutes. Remove opened shellfish and discard any that remain '
+            'closed after cooking. Save the steaming liquid.',
+            'Strain the steaming liquid through a fine-mesh sieve lined with a damp paper towel to catch grit. '
+            'Start with a splash in the tomato sauce, adding up to about ½ cup to start as the sauce needs it. '
+            'Taste before salting; the broth can be quite briny.',
+            'Pat the scallops and shrimp dry and sear them in a separate skillet with olive oil and butter until cooked through.',
+            'Toss the linguine in the tomato sauce. If it needs thinning but is already briny enough, add a splash of '
+            'reserved pasta water to loosen it. Fold in the cooked seafood, finish with parsley and olive oil, and serve promptly.'],
+  'note': 'Suggested starting point for the tomato base: two 28-oz cans of tomatoes, 1 medium yellow onion, '
+          '4 garlic cloves, 3 tbsp olive oil, and 2–3 tbsp each chopped parsley and torn basil. Scale to the amount '
+          'of pasta you are making; this is a starting batch, not a measured family recipe.'},
  {'id': 'flounder',
   'title': 'Breaded Flounder',
   'course': 'Main course',
@@ -118,7 +125,7 @@ seven_fishes_groups = {'Seafood': ['Lump crab meat',
              'Clams',
              'Mussels',
              'Flounder fillets'],
- 'Produce': ['Mushrooms', 'Garlic', 'Lemons', 'Fresh parsley', 'Cherry tomatoes'],
+ 'Produce': ['Mushrooms', 'Garlic', 'Lemons', 'Fresh parsley', 'Yellow onion', 'Fresh basil'],
  'Dairy & eggs': ['Cream cheese', 'Parmesan', 'Buttermilk', 'Butter', 'Eggs'],
  'Pantry': ['Panko breadcrumbs',
             'All-purpose flour',
@@ -133,7 +140,7 @@ seven_fishes_groups = {'Seafood': ['Lump crab meat',
             'Garlic powder',
             'Paprika',
             'Red pepper flakes',
-            'White wine'],
+            'Whole peeled San Marzano tomatoes'],
  'To serve': ['Marinara or garlic aioli',
               'Optional pairing: Pinot Grigio, Vermentino or Falanghina',
               'Optional pairing: Etna Rosso or Frappato']}
@@ -261,14 +268,14 @@ menus = [
         'prep': [
             {'title': 'Before shopping', 'text': 'Confirm guests, portions and ingredient quantities. Check equipment: oven and baking tray, pasta pot, deep frying pan and a separate pan for flounder. Plan who handles the last-minute frying.'},
             {'title': 'Before cooking', 'text': 'Thaw frozen seafood in the refrigerator. Gather and measure the ingredients once quantities are settled. Keep raw seafood chilled and use separate clean equipment for ready-to-eat foods.'},
-            {'title': 'Prepare the components', 'text': 'Clean mushrooms, make the crab filling and prepare aromatics. Set up the flounder breading station and calamari coating. Keep perishable components refrigerated until needed.'},
+            {'title': 'Prepare the components', 'text': 'Make the San Marzano tomato base ahead. Clean mushrooms, make the crab filling and prepare aromatics. Set up the flounder breading station and calamari coating. Keep perishable components refrigerated until needed.'},
             {'title': 'Appetizers first', 'text': 'Bake the mushrooms. Give the calamari its refrigerated 30-minute soak, then fry in small batches close to serving. The crisp coating is best served right away.'},
-            {'title': 'Finish the main courses', 'text': 'Cook the pasta and shellfish close to serving. For browned scallops, use a separate hot pan rather than the wine sauce. Pan-fry the flounder near the end; coordinate the two mains so neither sits waiting.'},
+            {'title': 'Finish the main courses', 'text': 'Reheat the tomato base, then cook the linguine and shellfish close to serving. Strain the clam and mussel broth into the tomato sauce, and sear the shrimp and scallops in a separate pan. Pan-fry the flounder near the end; coordinate the two mains so neither sits waiting.'},
         ],
         'notes': [
             {'title': 'Source', 'text': 'Organized from the supplied “Christmas Eve Feast of the Seven Fishes — Recipe Instructions” email. Sender details and headers are excluded. Crab, calamari, shrimp, scallops, clams, mussels and flounder span four dishes, not seven separate recipes.'},
             {'title': 'Still to fill in', 'text': 'Servings, portion size and ingredient amounts, except the supplied 1 cup of reserved pasta water. Guest count and serving time are needed for a detailed shopping/cooking plan.'},
-            {'title': 'Editorial notes', 'text': 'Instructions are organized and lightly edited. The refrigerated calamari soak, separate-pan scallop suggestion and prep sequence are added practical notes. They do not replace the source recipe.'},
+            {'title': 'Editorial notes', 'text': 'The owner clarified that the linguine uses a San Marzano tomato base. The suggested sauce proportions, straining method, refrigerated calamari soak and prep order are practical guidance.'},
         ],
         'pairings': [
             {'title': 'With calamari', 'text': 'Pinot Grigio, Vermentino or Falanghina.'},
