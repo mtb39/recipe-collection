@@ -13,9 +13,9 @@ No guest count, serving count, ingredient quantities beyond the reserved pasta w
 
 ## Added notes, not source instructions
 
-- The linguine note on straining shellfish broth and starting with ½ cup in the sauce is an editorial suggestion, not a quantity from the original email.
+- The owner clarified on December 15, 2026 that the linguine uses whole peeled San Marzano tomatoes with onion, garlic, fresh basil and parsley. This supersedes the original email’s white-wine and cherry-tomato method for the published recipe. The suggested sauce quantities and use of strained shellfish broth, up to about ½ cup to start, are editorial guidance.
 - Keep the calamari refrigerated during its soak.
-- Pat scallops dry and use a separate hot pan for a browned sear instead of trying to sear in wine broth.
+- Pat scallops dry and use a separate hot pan for a browned sear rather than simmering them in the sauce.
 - The proposed prep order is organizational advice, not the source's schedule.
 - Food-safety summary comes from FDA guidance: https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely
 
